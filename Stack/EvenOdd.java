@@ -22,8 +22,8 @@ public class EvenOdd {
                 OddCount++;
             }
         }
-
-        System.out.println("Total Event "+EvenCount+" total odd "+OddCount);
+        System.out.println("Hii git");
+        System.out.println("Total  "+EvenCount+" total odd "+OddCount);
 
 
     }

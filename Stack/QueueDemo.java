@@ -65,6 +65,5 @@ public class QueueDemo {
         q.dequeue();
         q.peek();
 
-        q.display();
     }
 }
